@@ -1,0 +1,9 @@
+[project]
+name = "terp-sight"
+version = "0.1.0"
+description = "The best free tech events at UMD each week, ranked for CS students."
+requires-python = ">=3.12"
+
+[tool.pytest.ini_options]
+pythonpath = ["."]
+testpaths = ["tests"]
