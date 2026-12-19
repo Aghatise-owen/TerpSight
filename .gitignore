@@ -1,0 +1,6 @@
+__pycache__/
+.venv/
+.pytest_cache/
+.DS_Store
+# Built fresh by GitHub Actions on every deploy:
+site/data/events.json

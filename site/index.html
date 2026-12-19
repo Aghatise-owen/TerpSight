@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Terp Sight: the best free tech events at UMD this week</title>
+<meta name="description" content="The best free tech events on the University of Maryland campus each week, ranked and explained for CS students.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@700;800&family=Barlow:wght@400;500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<a class="skip" href="#main">Skip to events</a>
+<header class="band top">
+  <div class="wrap">
+    <a href="#/" class="brand">Terp<span>Sight</span></a>
+    <p class="lede">The best free tech events on campus this week, ranked for CS students.</p>
+    <nav class="tabs" aria-label="Views">
+      <a href="#/" data-tab="week">This week</a>
+      <a href="#/saved" data-tab="saved">Saved <b id="savedCount"></b></a>
+    </nav>
+  </div>
+</header>
+
+<main id="main" class="band">
+  <div class="wrap" id="view" aria-live="polite">
+    <p class="mut">Loading events…</p>
+  </div>
+</main>
+
+<footer class="band foot">
+  <div class="wrap">
+    <details>
+      <summary>How scores work</summary>
+      <ul>
+        <li><b>Event type, up to 40:</b> hackathon 40 · research 35 · career 30 · workshop 25 · talk 15 · PhD talk 10</li>
+        <li><b>Topic, up to 25:</b> AI/ML 25 · data, vision, HCI, security and similar 18 · other CS 10</li>
+        <li><b>Beginner friendly, up to 15</b></li>
+        <li>Those 80 points are scaled to 100. Events in the next 3 days get +5.</li>
+      </ul>
+    </details>
+    <p id="sources" class="mut"></p>
+    <p class="mut">A student project by Owen Uwadiae-Odigie. Not affiliated with the University of Maryland. Always check the official event page.</p>
+  </div>
+</footer>
+<script type="module" src="app.js"></script>
+</body>
+</html>
